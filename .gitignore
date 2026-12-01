@@ -1,0 +1,45 @@
+# R
+.Rhistory
+.RData
+.Rapp.history
+.Rproj.user/
+*.Rproj
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Run outputs (public runner and synthetic demonstration)
+outputs/
+synthetic-data/generated/
+*.log
+*.tmp
+
+# All of Us Researcher Workbench working directories (controlled data and gated outputs; never commit)
+workbench-scripts/cache/
+workbench-scripts/figures/
+workbench-scripts/source_data/
+workbench-scripts/supp_tables/
+workbench-scripts/inputs_public/
+workbench-scripts/aou_aux/
+workbench-scripts/variants/
+workbench-scripts/variants_reclassified/
+workbench-scripts/cohort_inputs/
+workbench-scripts/controlled-input/
+workbench-scripts/*.vcf.bgz
+workbench-scripts/*.vcf.bgz.tbi
+
+# Data files that must never be added (participant-level or controlled)
+*.rds
+*.RDS
+*.parquet
+*.feather
+*.xlsx

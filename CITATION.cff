@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article and this software release."
+title: "Monogenic and Polygenic Contributions to Cardiomyopathy and Heart Failure Across Diverse Populations: statistical model code"
+type: software
+version: 1.3.0
+date-released: 2026-12-01
+authors:
+  - family-names: Tan
+    given-names: Jia W.
+  - family-names: Dikilitas
+    given-names: Ozan
+  - family-names: Figueiral
+    given-names: Marta
+  - family-names: Tan-Arroyo
+    given-names: Jennifer
+  - family-names: Olson
+    given-names: Rory
+  - family-names: Panwar
+    given-names: Deepak
+  - family-names: Cao
+    given-names: Jenny J.L.
+  - family-names: Srinivas
+    given-names: Akshatha N.
+  - family-names: Xiao
+    given-names: Yao
+  - family-names: Venettozzi
+    given-names: Marcella
+  - family-names: Pinto e Vairo
+    given-names: Filippo
+  - family-names: Schaid
+    given-names: Daniel J.
+  - family-names: Klee
+    given-names: Eric W.
+  - family-names: Pereira
+    given-names: Naveen L.
+license: MIT
+repository-code: "https://github.com/ozandikilitas/cardiomyopathy-monogenic-polygenic-aou"

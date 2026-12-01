@@ -1,0 +1,9 @@
+# R packages loaded by the analysis scripts in the All of Us Researcher Workbench (base R 4.4; splines, tools and utils ship with R)
+tidyverse
+survival
+data.table
+patchwork
+scales
+readxl
+rms
+bit64

@@ -1,0 +1,1 @@
+stop("CANARY_SOURCE_ERROR")

@@ -1,0 +1,10 @@
+"outcome","stratum","estimator","age","cumulative_incidence_pct"
+"ACHF","Overall","aalen_johansen_death_competing",50,34.9574127815457
+"ACHF","Overall","aalen_johansen_death_competing",60,48.5456304987389
+"ACHF","Overall","aalen_johansen_death_competing",70,50.6619658550532
+"NIHF","Overall","aalen_johansen_death_competing",50,15.6613962572818
+"NIHF","Overall","aalen_johansen_death_competing",60,23.353782516609
+"NIHF","Overall","aalen_johansen_death_competing",70,24.779716353975
+"NICM","Overall","aalen_johansen_death_competing",50,37.4738628474572
+"NICM","Overall","aalen_johansen_death_competing",60,49.7881797926791
+"NICM","Overall","aalen_johansen_death_competing",70,51.9814569024161

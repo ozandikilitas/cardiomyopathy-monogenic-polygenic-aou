@@ -1,0 +1,10 @@
+"outcome","stratum","estimator","age","cumulative_diagnosis_pct","conf_low_pct","conf_high_pct"
+"ACHF","Overall","delayed_entry_km_complement",50,35.0065294202701,32.7672225250156,37.1712522278302
+"ACHF","Overall","delayed_entry_km_complement",60,48.7984317613126,46.5233666327456,50.9767084233417
+"ACHF","Overall","delayed_entry_km_complement",70,50.9870874959839,48.6865364994487,53.184497240173
+"NIHF","Overall","delayed_entry_km_complement",50,15.6865074888744,13.9761361226122,17.362872358815
+"NIHF","Overall","delayed_entry_km_complement",60,23.5166645723004,21.5690663897668,25.4158999659954
+"NIHF","Overall","delayed_entry_km_complement",70,24.9990789600577,22.9884030206222,26.9572586795471
+"NICM","Overall","delayed_entry_km_complement",50,37.5185410234866,35.2672641250682,39.691522950978
+"NICM","Overall","delayed_entry_km_complement",60,50.0322775739399,47.7715222013778,52.1951741715579
+"NICM","Overall","delayed_entry_km_complement",70,52.3081545523825,50.0153436766137,54.4957935194353

@@ -1,0 +1,15 @@
+Reference runtime: R 4.4.2
+Required packages: survival 3.8-6; rms 8.1-1; Hmisc 5.2-6
+Dependency closure: 71 source packages listed in source-packages.tsv
+Base platform: linux/amd64
+Base image: r-base:4.4.2@sha256:cdeeabb201527cabe0b045ff805d27a7108d79eb72dc21760a40f1d07d187563
+Base registry index: sha256:fe9b29520eeb5292d814b0958783c0ddfcdab37402967a3e67307604354f98d7
+Debian snapshot: 20250224T000000Z
+Library: /opt/cmp-library
+Locale: C
+Timezone: UTC
+Original-generating R and package versions: unknown
+Reproduction scope: package-compatible reference environment
+Disclosure contract: cmp-model-release-v2
+Disclosure digest: eee3a50af72387bd1ad2cb6890427a35a0d1192c1347737994f7329b14b05111
+Release: 1.3.0
