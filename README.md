@@ -205,7 +205,8 @@ https://github.com/ozandikilitas/cardiomyopathy-monogenic-polygenic-aou
 ## Citation
 
 If you use this code, please cite the article and this software release. `CITATION.cff` gives
-the citation metadata. The version used in the article is archived on Zenodo.
+the citation metadata. The version used in the article (release 1.3.0) is archived on Zenodo:
+https://doi.org/10.5281/zenodo.24737338.
 
 ## Contact
 
